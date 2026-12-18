@@ -1,0 +1,45 @@
+{% extends "base.html" %}{% load static %}
+{% block product_styles %}<link rel="stylesheet" href="{% static 'kitchen/catalog_preview.css' %}">{% endblock %}
+{% block content %}
+<section class="catalog-banner">
+  <div><h1>با مواد خونه چی بپزم؟</h1><p>بگو چی توی خونه داری و برای چند نفر می‌پزی، تا ببینی کدوم غذاها رو می‌تونی درست کنی.</p><a class="basket-jump" href="#pantry">مواد خونه‌م رو انتخاب کنم ←</a></div>
+</section>
+<div class="catalog-layout">
+  <aside id="pantry" class="panel">
+    <form action="{% url 'preview-home' %}#results" method="get">
+      <input type="hidden" name="search" value="1">
+      <label for="servings">چند نفرین؟</label>
+      <input class="guests" type="number" min="1" max="100" required id="servings" name="servings" value="{{ servings }}">
+      <fieldset><legend>توی خونه چی داری؟</legend>
+        <label for="ingredient-search">اسم ماده رو پیدا کن</label>
+        <input id="ingredient-search" type="search" placeholder="مثلاً سیب‌زمینی">
+        <div class="ingredients">{% for item in ingredients %}
+          <label{% if item.ready %} data-aliases="کنسرو {{ item.name }}"{% endif %}><input type="checkbox" name="ingredient" value="{{ item.key }}"{% if item.selected %} checked{% endif %}> {{ item.name }}</label>
+        {% endfor %}</div>
+        <p id="ingredient-empty" hidden>چیزی با این اسم پیدا نشد.</p>
+        <p class="small" id="selection-count" aria-live="polite"></p>
+      </fieldset>
+      <p class="small muted">«آماده» یعنی خودت قبلاً پختی یا کنسروش رو داری.</p>
+      <p class="small muted">آب رو توی سبد حساب نمی‌کنیم. مقدار لازم رو توی هر دستور ببین و با چیزی که داری بسنج.</p>
+      <button>پیشنهاد غذا</button> <a class="back" href="{% url 'preview-home' %}">از اول انتخاب کنم</a>
+    </form>
+  </aside>
+  <section id="results" aria-label="دستورها">
+    {% if submitted %}
+      {% if declined %}<p role="status" class="choice-note">هیچ‌کدوم به دلت ننشست؟ می‌تونی مواد سبدت رو تغییر بدی و دوباره ببینی چی پیشنهاد می‌شه.</p>{% endif %}
+      {% if results %}
+        <h2>بدون خرید <small>({{ exact_count }})</small></h2>
+        {% if exact_count %}<div class="grid">{% for row in results %}{% if not row.missing %}{% include "kitchen/catalog_preview_card.html" with item=row %}{% endif %}{% endfor %}</div>
+        {% else %}<p>هنوز برای هیچ غذایی همهٔ مواد آماده نیست.</p>{% endif %}
+        {% if partial_count %}<h2>با یکی دو قلم دیگه <small>({{ partial_count }})</small></h2>
+          <div class="grid">{% for row in results %}{% if row.missing %}{% include "kitchen/catalog_preview_card.html" with item=row %}{% endif %}{% endfor %}</div>
+        {% endif %}
+      {% else %}<h2>برای این سبد غذایی پیدا نشد</h2><p>یه مادهٔ اصلی دیگه از چیزهایی که داری انتخاب کن. اینجا غذاهایی رو می‌بینی که بیشتر از دو قلم خرید ندارن.</p>{% endif %}
+      {% if not declined %}<p><a class="back" href="{{ none_url }}#results">هیچ‌کدام</a></p>{% endif %}
+    {% else %}
+      <h2>همهٔ غذاها <small>({{ catalog|length }})</small></h2>
+      <div class="grid">{% for row in catalog %}{% include "kitchen/catalog_preview_card.html" with item=row %}{% endfor %}</div>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

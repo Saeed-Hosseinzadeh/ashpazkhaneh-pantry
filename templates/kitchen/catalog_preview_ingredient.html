@@ -1,0 +1,4 @@
+<li><div class="ingredient-line"><strong>{{ item.name }}</strong>{% if item.status %} <small>{{ item.status }}</small>{% endif %}</div>
+  <div class="ingredient-amount">{% if item.household %}{{ item.household }} <span class="measure-reference">({{ item.quantity }})</span>{% else %}{{ item.quantity }}{% endif %}</div>
+  {% if item.guidance %}<div class="small muted">{{ item.guidance }}</div>{% endif %}
+</li>

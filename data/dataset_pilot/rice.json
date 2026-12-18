@@ -1,0 +1,194 @@
+[
+  {
+    "id": "IRP-05",
+    "name": "دمی گوجه و سیب‌زمینی",
+    "servings": 3,
+    "intro": "مواد پایه برای 3 نفر",
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "برنج سفید دانه‌بلند خشک",
+        "qty": 225,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "tomato",
+        "name": "گوجه‌فرنگی رسیده",
+        "qty": 300,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "potato",
+        "name": "سیب‌زمینی پوست‌گرفته",
+        "qty": 180,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 75,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب پخت",
+        "qty": 200,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 12,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 3,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-06",
+    "name": "عدس‌پلو با پیازداغ",
+    "servings": 4,
+    "intro": "مواد پایه برای 4 نفر",
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "برنج سفید خشک",
+        "qty": 260,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "green_lentils",
+        "name": "عدس سبز خشک",
+        "qty": 140,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 200,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 24,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب پخت و آبکش",
+        "qty": 2500,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 4,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "cinnamon",
+        "name": "دارچین",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-07",
+    "name": "رشته‌پلو پیازی",
+    "servings": 2,
+    "intro": "مواد پایه برای 2 نفر",
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "برنج سفید خشک",
+        "qty": 120,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "toasted_pilaf_noodles",
+        "name": "رشته پلویی برشته خشک",
+        "qty": 60,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 100,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 12,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب جوشاندن و آبکش",
+        "qty": 1200,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 2,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  }
+]

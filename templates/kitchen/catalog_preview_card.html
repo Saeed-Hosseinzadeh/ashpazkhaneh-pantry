@@ -1,0 +1,21 @@
+{% load static %}
+<article class="card" data-recipe-id="{{ item.id }}">
+  <h3><a href="{{ item.url }}">
+    {% if item.photo %}<img class="dish-photo" src="{% static 'kitchen/'|add:item.photo %}" width="720" height="480" alt="" loading="lazy" decoding="async">{% endif %}
+    {{ item.name }}
+  </a></h3>
+  <p>{{ item.intro }}</p>
+  {% if item.shortages %}
+    <div class="shortages">
+      <strong>برای {{ servings }} نفر لازم داری</strong>
+      <ul>
+        {% for shortage in item.shortages %}
+          <li>{{ shortage.name }} · {{ shortage.amount }}
+            {% if shortage.prepare %}<small>{{ shortage.prepare }} رو اول بپز و بعد از آبکش کردن اندازه بگیر. زمانش جداست.</small>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endif %}
+  <a class="read-recipe" href="{{ item.url }}" aria-label="مواد {{ item.name }} رو ببین">مقدارها رو ببین ←</a>
+</article>

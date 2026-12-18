@@ -1,0 +1,69 @@
+body { background: #faf5e9; color: #28392e; }
+header { background: #fffaf0; border-bottom: 2px solid #decda4; }
+header .brand { color: #245641; }
+header .tag { color: #653b26; background: #f8e4b8; }
+main { max-width: 1150px; }
+.catalog-banner { position: relative; overflow: hidden; isolation: isolate; background: #174d3b; color: #fff9e7; border-radius: 25px 25px 7px 25px; padding: clamp(22px, 4.5vw, 62px); margin-bottom: 26px; }
+.catalog-banner::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, transparent 8%, rgb(23 77 59 / 30%) 40%, #174d3b 68%), url("iranian-table.jpg") left 48% / cover no-repeat; }
+.catalog-banner > div { max-width: 54%; }
+.catalog-banner h1 { line-height: 1.45; }
+.basket-jump { display: inline-block; padding: 7px 16px; margin-top: 18px; font-weight: bold; border-radius: 12px; color: #3c321b; background: #ffcf67; }
+.catalog-banner h1, .catalog-detail h1 { margin: 0; }
+.catalog-banner p, .card p { margin: 0; }
+.catalog-layout, .detail-layout { display: grid; grid-template-columns: minmax(235px, 0.8fr) minmax(0, 2fr); align-items: start; gap: 26px; }
+.detail-layout { grid-template-columns: minmax(280px, 1fr) minmax(0, 1.5fr); }
+.catalog-layout :is(section, aside), .detail-layout section { min-width: 0; }
+.catalog-layout h2:first-child, .detail-layout h2:first-child, .card h3 { margin-top: 0; }
+.catalog-layout fieldset { padding: 0; border: 0; min-width: 0; margin: 16px 0 0; }
+.catalog-layout legend { font-weight: bold; }
+.catalog-layout .ingredients label:has(input:checked) { background: #edf4e7; }
+.catalog-layout .ingredients label[hidden] { display: none; }
+.catalog-layout .grid { gap: 12px; }
+.catalog-layout .panel, .detail-layout .panel { border-top: 4px solid #d29829; }
+.catalog-layout .card { background: #fffdf7; border-color: #e1d5bd; border-inline-start: 5px solid #ba603c; border-radius: 16px 4px 16px 16px; box-shadow: 0 4px 14px rgb(68 45 18 / 5%); }
+.catalog-layout .card:nth-child(4n + 2) { border-inline-start-color: #658749; }
+.catalog-layout .card:nth-child(4n + 3) { border-inline-start-color: #d39d28; }
+.catalog-layout .card:nth-child(4n) { border-inline-start-color: #518783; }
+.catalog-layout h2 small { color: #726045; font-size: .72em; }
+.catalog-layout .card:hover { border-color: #ad9068; }
+.dish-photo { width: 100%; height: auto; object-fit: cover; border-radius: 14px; }
+.catalog-detail .dish-photo { max-height: 360px; margin-bottom: 16px; }
+.catalog-layout .ingredients { display: flex; flex-wrap: wrap; gap: 7px; padding: 4px; }
+.catalog-layout .ingredients label { display: flex; align-items: center; gap: 5px; padding: 6px 11px; border: 1px solid #d5dfd4; border-radius: 22px; cursor: pointer; min-height: 44px; }
+.catalog-layout .ingredients label:has(input:checked) { border-color: #246448; color: #184f3e; font-weight: bold; }
+.catalog-layout .ingredients label:focus-within { outline: 2px solid #a54d20; }
+.card h3 { width: 100%; margin-bottom: 0; }
+.card h3 a, .card .dish-photo { display: block; }
+.card .dish-photo { margin-bottom: 12px; }
+.shortages { align-self: stretch; background: #faeddc; color: #703b21; border-radius: 12px; padding: 10px 14px; font-size: .9rem; }
+.shortages ul { margin: 4px 0 0; padding-inline-start: 18px; }
+.shortages small { display: block; color: #554234; }
+.read-recipe { margin-top: auto; font-weight: bold; }
+.back, .read-recipe { text-decoration: underline; text-underline-offset: .24em; }
+.back { display: inline-block; padding: 5px; }
+.choice-note { background: #e6f0e0; padding: 10px 16px; border-radius: 9px; }
+.guests { width: 5.5em; }
+.catalog-detail .method { padding: 0 12px; }
+.method ol { padding-inline-start: 1.9em; }
+.method ol li { margin-block: 11px; padding-inline-start: 5px; }
+.method li::marker { color: #184f3e; font-weight: bold; }
+.method details { border-top: 1px solid #c6d0c4; padding-top: 12px; }
+.detail-heading { border-radius: 16px; border-inline-start: 6px solid #d29124; background: #f7e4b9; padding: 16px 24px; margin: 12px 0 22px; }
+.detail-heading p { margin: 0; }
+.method { background: #fffdf7; border-radius: 16px; border: 1px solid #e1d5bd; }
+.catalog-detail .method { padding: 20px; }
+.ingredient-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.ingredient-line small { color: #536750; }
+.ingredient-amount { color: #1a634d; font-weight: bold; }
+.measure-reference { font-weight: normal; color: #655e50; }
+.method ol li::marker { color: #a24327; }
+.method ol li { border-bottom: 1px solid #e8dfc9; padding-bottom: 8px; }
+summary { cursor: pointer; }
+:focus-visible { outline: 3px solid #a54d20; outline-offset: 2px; }
+@media (max-width: 760px) {
+  .catalog-layout, .detail-layout { grid-template-columns: minmax(0,1fr); gap: 16px; }
+  main { padding: 0 14px; }
+  .panel, .card { padding: 16px; }
+  .catalog-banner::before { background: linear-gradient(90deg, rgb(23 77 59 / 64%), rgb(23 77 59 / 96%)), url("iranian-table.jpg") center / cover no-repeat; }
+  .catalog-banner > div { max-width: 100%; }
+}

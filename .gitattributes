@@ -1,0 +1,5 @@
+# The pilot verifies the SHA-256 of the original bytes before parsing JSON.
+# Keep text diffs while disabling automatic newline conversion on checkout.
+data/dataset_pilot/pan.json -text diff
+data/dataset_pilot/rice.json -text diff
+data/dataset_pilot/legumes.json -text diff

@@ -1,0 +1,266 @@
+[
+  {
+    "id": "IRP-01",
+    "name": "کوکوی سیب‌زمینی پخته",
+    "servings": 4,
+    "intro": "مواد پایه برای 4 نفر",
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "سیب‌زمینی پوست‌گرفته",
+        "qty": 640,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "egg",
+        "name": "تخم‌مرغ متوسط",
+        "qty": 4,
+        "unit": "count",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 20,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 2,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب پخت و دورریز",
+        "qty": 1000,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-02",
+    "name": "کوکوی تره",
+    "servings": 3,
+    "intro": "مواد پایه برای 3 نفر",
+    "ingredients": [
+      {
+        "key": "leek_chive",
+        "name": "ترهٔ سبزی‌خوردن، پاک‌شده",
+        "qty": 300,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "egg",
+        "name": "تخم‌مرغ متوسط",
+        "qty": 3,
+        "unit": "count",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "wheat_flour",
+        "name": "آرد گندم",
+        "qty": 15,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 12,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 1.5,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "black_pepper",
+        "name": "فلفل سیاه آسیاب‌شده",
+        "qty": 0.3,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 0.75,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-03",
+    "name": "کوکوی کدو سبز",
+    "servings": 2,
+    "intro": "مواد پایه برای 2 نفر",
+    "ingredients": [
+      {
+        "key": "zucchini",
+        "name": "کدو سبز",
+        "qty": 300,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 40,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "egg",
+        "name": "تخم‌مرغ متوسط",
+        "qty": 2,
+        "unit": "count",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "wheat_flour",
+        "name": "آرد گندم",
+        "qty": 18,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 12,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 0.5,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-04",
+    "name": "اشکنهٔ پیاز و سیب‌زمینی",
+    "servings": 5,
+    "intro": "مواد پایه برای 5 نفر",
+    "ingredients": [
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 350,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "potato",
+        "name": "سیب‌زمینی پوست‌گرفته",
+        "qty": 500,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "egg",
+        "name": "تخم‌مرغ متوسط",
+        "qty": 5,
+        "unit": "count",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب آشامیدنی خوراک",
+        "qty": 1250,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "wheat_flour",
+        "name": "آرد گندم",
+        "qty": 20,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 20,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "dried_fenugreek",
+        "name": "شنبلیله خشک",
+        "qty": 2,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 2.5,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  }
+]

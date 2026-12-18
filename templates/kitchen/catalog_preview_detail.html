@@ -1,0 +1,29 @@
+{% extends "base.html" %}{% load static %}
+{% block product_styles %}<link rel="stylesheet" href="{% static 'kitchen/catalog_preview.css' %}">{% endblock %}
+{% block content %}
+<article class="catalog-detail" data-recipe-id="{{ recipe.id }}">
+  <a class="back" href="{{ back_url }}#results">→ برگرد به غذاها</a>
+  <div class="detail-heading"><h1>{{ recipe.name }}</h1><p>{{ recipe.intro }}</p></div>
+  {% if recipe.photo %}
+    <img class="dish-photo" src="{% static 'kitchen/'|add:recipe.photo %}" width="1536" height="1024" alt="{{ recipe.name }}">
+    <small>تصویر نمایشی با هوش مصنوعی ساخته شده.</small>
+  {% endif %}
+  <div class="detail">
+    <section class="panel" id="amounts">
+      <h2>مواد لازم</h2>
+      <p class="small muted">اینجا هر لیوان ۲۵۰ میلی‌لیتره و هر قاشق چای‌خوری ۵ میلی‌لیتر. اندازهٔ سبزیجات تقریبیه؛ اگه ترازو داری، وزن کنار هر ماده رو ببین.</p>
+      <form method="get" action="#amounts">
+        {% for key in selected_keys %}<input type="hidden" name="ingredient" value="{{ key }}">{% endfor %}
+        {% if submitted %}<input type="hidden" name="search" value="1">{% endif %}
+        <label for="servings">برای چند نفر می‌پزی؟ <small>(دستور اصلی: {{ recipe.servings }} نفر)</small></label>
+        <input class="guests" id="servings" type="number" name="servings" required min="1" max="100" value="{{ servings }}"> <button>مقدارها رو تنظیم کن</button>
+      </form>
+      <ul class="list">{% for item in ingredients %}{% if not item.optional %}{% include "kitchen/catalog_preview_ingredient.html" %}{% endif %}{% endfor %}</ul>
+      {% regroup ingredients|dictsort:"optional" by optional as ingredient_groups %}
+      {% for group in ingredient_groups %}{% if group.grouper %}<h3>مواد اختیاری</h3>
+        <ul class="list">{% for item in group.list %}{% include "kitchen/catalog_preview_ingredient.html" %}{% endfor %}</ul>
+      {% endif %}{% endfor %}
+    </section>
+  </div>
+</article>
+{% endblock %}

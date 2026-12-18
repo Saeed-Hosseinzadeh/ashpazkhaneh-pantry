@@ -1,0 +1,194 @@
+[
+  {
+    "id": "IRP-08",
+    "name": "عدسی با سیب‌زمینی",
+    "servings": 3,
+    "intro": "مواد پایه برای 3 نفر",
+    "ingredients": [
+      {
+        "key": "lentil_dry",
+        "name": "عدس قهوه‌ای خشک",
+        "qty": 210,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "potato",
+        "name": "سیب‌زمینی پوست‌گرفته",
+        "qty": 210,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 90,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 10,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب آشامیدنی",
+        "qty": 900,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-09",
+    "name": "خوراک لوبیا چیتی با رب",
+    "servings": 4,
+    "intro": "مواد پایه برای 4 نفر",
+    "ingredients": [
+      {
+        "key": "pinto_bean_cooked",
+        "name": "لوبیا چیتی کاملاً پخته و آبکش‌شده",
+        "qty": 640,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 160,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "tomato_paste",
+        "name": "رب گوجه‌فرنگی",
+        "qty": 40,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 10,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب آشامیدنی",
+        "qty": 400,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      },
+      {
+        "key": "turmeric",
+        "name": "زردچوبه",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "id": "IRP-10",
+    "name": "خوراک نخود و کدو با گوجه",
+    "servings": 2,
+    "intro": "مواد پایه برای 2 نفر",
+    "ingredients": [
+      {
+        "key": "chickpea_cooked",
+        "name": "نخود کاملاً پخته و آبکش‌شده",
+        "qty": 260,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "zucchini",
+        "name": "کدو سبز",
+        "qty": 240,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "tomato",
+        "name": "گوجه‌فرنگی",
+        "qty": 200,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "onion",
+        "name": "پیاز پوست‌گرفته",
+        "qty": 80,
+        "unit": "g",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "oil",
+        "name": "روغن مایع",
+        "qty": 10,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "water",
+        "name": "آب آشامیدنی",
+        "qty": 50,
+        "unit": "ml",
+        "optional": false,
+        "scale": ""
+      },
+      {
+        "key": "salt",
+        "name": "نمک",
+        "qty": 1,
+        "unit": "g",
+        "optional": true,
+        "scale": ""
+      }
+    ]
+  }
+]
