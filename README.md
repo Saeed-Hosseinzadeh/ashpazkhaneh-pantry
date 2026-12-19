@@ -4,6 +4,14 @@ A Persian, right-to-left Django app that turns a basket of ingredients into a sh
 
 ![Chive kuku](static/kitchen/irp-02-card.jpg)
 
+**[Launch the interactive demo](https://saeed-hosseinzadeh.github.io/ashpazkhaneh-pantry/)** · [Try a sample basket](https://saeed-hosseinzadeh.github.io/ashpazkhaneh-pantry/#search=1&servings=2&ingredient=rice&ingredient=onion&ingredient=oil)
+
+## Browser edition
+
+The live demo runs entirely in the browser on GitHub Pages. Choose ingredients, select a dish and adjust servings. The URL fragment keeps the basket shareable. Anyone with the full link can see that selection.
+
+Django renders the initial page and calculates household measures for 1–100 servings at build time. JavaScript ranks dishes locally. After changes, run `python build_pages.py` and `python test_pages.py` from the repository root with Django and Node.js installed. Commit the regenerated page with its source. The parity check compares rankings and shortages across 506 synthetic baskets.
+
 ## Try it locally
 
 Use Python 3.14 in a fresh virtual environment. Run these commands from the repository root.
